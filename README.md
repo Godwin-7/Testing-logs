@@ -1,1 +1,1 @@
-# Testing logs details 
+# Test log details 
